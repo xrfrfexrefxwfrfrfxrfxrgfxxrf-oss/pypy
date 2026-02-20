@@ -2,7 +2,7 @@ import requests
 import time
 import random
 
-url = "https://guns.lol/gqt"
+url = "https://cookiesmovie.netlify.app"
 
 # format: http://username:password@ip:port
 proxy_url = "http://zkomftmd:hcpbbrbuxmyf@64.137.96.74:6641"
